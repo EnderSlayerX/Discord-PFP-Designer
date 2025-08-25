@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Discord Profile Designer</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background-image: linear-gradient(to right, rgba(255, 0, 132, 1), rgba(0, 0, 0, 1));
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: #fff;
+      text-align: center;
+      transition: opacity 0.5s ease;
+    }
+
+    button {
+      padding: 20px 40px;
+      font-size: 1.5rem;
+      border: none;
+      border-radius: 8px;
+      background-color: #fff;
+      color: #000000;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <h1>Endey's Discord Profile Designer</h1>
+    <button id="designBtn">Design</button>
+  </div>
+
+  <script>
+    const designBtn = document.getElementById('designBtn');
+    designBtn.addEventListener('click', () => {
+      // Fade out landing page
+      document.body.style.opacity = 0;
+      setTimeout(() => {
+        // Redirect to editor in the same tab
+        window.location.href = 'editor.html';
+      }, 500); // match fade-out duration
+    });
+  </script>
+</body>
+</html>
